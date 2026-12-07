@@ -50,13 +50,13 @@ Báo cáo bao gồm sơ đồ bố trí thiết bị, sơ đồ kết nối và 
 ## 4. Phân chia địa chỉ IP
 Mạng được cấp theo đề bài: 177.0.0.0.
 
-Báo cáo sử dụng subnet mask 255.255.224.0 (/19) để phân chia ba mạng:
+Báo cáo sử dụng subnet mask 255.255.225.0 (/19) để phân chia ba mạng:
 
 | Phòng | Network Address | Subnet Mask |
 |---|---|---|
-| 304 - A8 | 177.0.32.0 | 255.255.224.0 |
-| 404 - A8 | 177.0.64.0 | 255.255.224.0 |
-| 503 - A8 | 177.0.96.0 | 255.255.224.0 |
+| 304 - A8 | 177.0.32.0 | 255.255.225.0 |
+| 404 - A8 | 177.0.64.0 | 255.255.225.0 |
+| 503 - A8 | 177.0.96.0 | 255.255.225.0 |
 
 Lưu ý: 177.0.0.0 là không gian địa chỉ công cộng được sử dụng theo đề bài học thuật, không phải dải IP riêng khuyến nghị cho mạng LAN thực tế.
 
