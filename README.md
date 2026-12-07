@@ -24,6 +24,28 @@ Các khu vực triển khai:
 - Phòng 503 - A8
 
 Báo cáo bao gồm sơ đồ bố trí thiết bị, sơ đồ kết nối và phương án đi dây cho từng phòng.
+### Hình ảnh thiết kế hệ thống mạng
+
+#### 1. Sơ đồ mạng tổng thể
+![Sơ đồ mạng tổng thể](01-overall-network-draft.png)
+
+#### 2. Sơ đồ bố trí phòng
+![Sơ đồ bố trí](02-room-layout.png)
+
+#### 3. Sơ đồ topology mạng
+![Network Topology](03-network-topology.png)
+
+#### 4. Sơ đồ kết nối các phòng
+![Kết nối các phòng](04-room-connections.png)
+
+#### 5. Thiết kế đi dây phòng 304
+![Phòng 304](05-room-304-cabling.png)
+
+#### 6. Thiết kế đi dây phòng 404
+![Phòng 404](06-room-404-cabling.png)
+
+#### 7. Thiết kế đi dây phòng 503
+![Phòng 503](07-room-503-cabling.png)
 
 ## 4. Phân chia địa chỉ IP
 Mạng được cấp theo đề bài: 177.0.0.0.
